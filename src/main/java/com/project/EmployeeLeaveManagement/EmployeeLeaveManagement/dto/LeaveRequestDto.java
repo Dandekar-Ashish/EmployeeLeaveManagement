@@ -1,6 +1,5 @@
 package com.project.EmployeeLeaveManagement.EmployeeLeaveManagement.dto;
 
-import com.project.EmployeeLeaveManagement.EmployeeLeaveManagement.models.Employee;
 import com.project.EmployeeLeaveManagement.EmployeeLeaveManagement.models.LeaveStatus;
 import com.project.EmployeeLeaveManagement.EmployeeLeaveManagement.models.LeaveType;
 import lombok.AllArgsConstructor;

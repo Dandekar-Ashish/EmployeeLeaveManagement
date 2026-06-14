@@ -2,7 +2,6 @@ package com.project.EmployeeLeaveManagement.EmployeeLeaveManagement.service;
 
 import com.project.EmployeeLeaveManagement.EmployeeLeaveManagement.dto.CreateEmployeeRequest;
 import com.project.EmployeeLeaveManagement.EmployeeLeaveManagement.dto.EmployeeDto;
-import com.project.EmployeeLeaveManagement.EmployeeLeaveManagement.models.Employee;
 
 import java.util.List;
 
