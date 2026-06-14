@@ -11,46 +11,46 @@ import java.util.List;
 public class EmployeeServiceImpl implements EmployeeService {
     @Override
     public List<EmployeeDto> getEmployees() {
-        return List.of();
+        throw new UnsupportedOperationException("getEmployees is not yet implemented");
     }
 
     @Override
     public EmployeeDto getEmployeeById(Long id) {
-        return null;
+        throw new UnsupportedOperationException("getEmployeeById is not yet implemented");
     }
 
     @Override
     public EmployeeDto getEmployeeByEmpId(String empId) {
-        return null;
+        throw new UnsupportedOperationException("getEmployeeByEmpId is not yet implemented");
     }
 
     @Override
     public EmployeeDto getEmployeeByDept(String dept) {
-        return null;
+        throw new UnsupportedOperationException("getEmployeeByDept is not yet implemented");
     }
 
     @Override
     public List<EmployeeDto> searchEmployeeByName(String name) {
-        return List.of();
+        throw new UnsupportedOperationException("searchEmployeeByName is not yet implemented");
     }
 
     @Override
     public EmployeeDto addEmployee(CreateEmployeeRequest request) {
-        return null;
+        throw new UnsupportedOperationException("addEmployee is not yet implemented");
     }
 
     @Override
     public boolean updateEmployee(Long id, CreateEmployeeRequest request) {
-        return false;
+        throw new UnsupportedOperationException("updateEmployee is not yet implemented");
     }
 
     @Override
     public boolean deleteEmployee(Long id) {
-        return false;
+        throw new UnsupportedOperationException("deleteEmployee is not yet implemented");
     }
 
     @Override
     public boolean deactivateEmployee(Long id) {
-        return false;
+        throw new UnsupportedOperationException("deactivateEmployee is not yet implemented");
     }
 }

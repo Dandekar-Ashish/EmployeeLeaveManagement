@@ -12,7 +12,7 @@ public class ValidationException extends BusinessException {
 
     public ValidationException(String message) {
         super(message,"VALIDATION_ERROR");
-        this.errors = null;
+        this.errors = new HashMap<>();
     }
 
     public ValidationException(String message, Map<String,String> errors) {
